@@ -1,5 +1,6 @@
-broadcom-sta-modules-6.18.15+deb13-amd64-signed
-nvidia-kernel-550.163.01-6.18.15+deb13-amd64-signed
-rtl88x2bu-modules-6.18.15+deb13-amd64-signed
-v4l2loopback-modules-6.18.15+deb13-amd64-signed
-virtualbox-modules-6.18.15+deb13-amd64-signed
+broadcom-sta-modules-7.2.11+deb13-amd64-signed
+nvidia-kernel-550.163.01-7.2.11+deb13-amd64-signed
+rtl88x2bu-modules-7.2.11+deb13-amd64-signed
+v4l2loopback-modules-7.2.11+deb13-amd64-signed
+virtualbox-modules-7.2.11+deb13-amd64-signed
+linux-base=4.17~bpo13+1
