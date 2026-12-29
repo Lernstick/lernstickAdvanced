@@ -52,6 +52,7 @@ flatpak -y install \
 	com.heroicgameslauncher.hgl \
 	com.jgraph.drawio.desktop \
 	com.usebottles.bottles \
+	com.yutovo.yutovo \
 	de.mediathekview.MediathekView \
 	dev.ters.LocalTranslate \
 	fr.handbrake.ghb \
